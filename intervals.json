@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:35:14.760925",
+  "generated_at": "2026-12-05T09:45:39.283610",
   "version": "3.106",
   "script_hash": "f323f1d6d720",
   "scan_hours": 72,
@@ -4881,6 +4881,56 @@
           "avg_hr": 117,
           "max_hr": 130,
           "avg_cadence": 86.25883,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i218478191",
+      "date": "2026-12-05",
+      "type": "Run",
+      "name": "Afternoon \u30e9\u30f3",
+      "interval_summary": [
+        "1x 25m59s 127bpm",
+        "1x 2m58s 118bpm",
+        "1x 37m54s 142bpm",
+        "1x 20m3s 138bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1559s@127bpm87rpm",
+          "duration_secs": 1559,
+          "avg_hr": 127,
+          "max_hr": 154,
+          "avg_cadence": 86.65915,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "178s@118bpm54rpm",
+          "duration_secs": 178,
+          "avg_hr": 118,
+          "max_hr": 153,
+          "avg_cadence": 53.55618,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "2274s@142bpm68rpm",
+          "duration_secs": 2274,
+          "avg_hr": 142,
+          "max_hr": 173,
+          "avg_cadence": 68.05981,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1203s@138bpm84rpm",
+          "duration_secs": 1203,
+          "avg_hr": 138,
+          "max_hr": 162,
+          "avg_cadence": 84.46007,
           "zone": 1
         }
       ]
