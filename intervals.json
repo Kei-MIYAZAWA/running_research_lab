@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:48:57.069134",
+  "generated_at": "2026-12-19T13:40:42.214517",
   "version": "3.106",
   "script_hash": "f323f1d6d720",
   "scan_hours": 72,
@@ -2412,6 +2412,36 @@
           "max_hr": 160,
           "avg_cadence": 86.0,
           "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i224838929",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "Night \u30e9\u30f3",
+      "interval_summary": [
+        "1x 22m15s 136bpm",
+        "1x 24m12s 152bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1335s@136bpm85rpm",
+          "duration_secs": 1335,
+          "avg_hr": 136,
+          "max_hr": 151,
+          "avg_cadence": 85.32278,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1452s@152bpm69rpm",
+          "duration_secs": 1452,
+          "avg_hr": 152,
+          "max_hr": 177,
+          "avg_cadence": 68.59779,
+          "zone": 3
         }
       ]
     }
