@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:34:49.680305",
+  "generated_at": "2026-12-21T16:10:59.723604",
   "version": "3.106",
   "script_hash": "f323f1d6d720",
   "scan_hours": 72,
@@ -2015,6 +2015,81 @@
           "avg_hr": 140,
           "max_hr": 143,
           "avg_cadence": 86.2,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225796725",
+      "date": "2026-12-21",
+      "type": "Run",
+      "name": "Evening \u30e9\u30f3",
+      "interval_summary": [
+        "6x 5m59s 132bpm",
+        "1x 3m 136bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 364,
+          "avg_hr": 127,
+          "max_hr": 137,
+          "avg_cadence": 87.022285,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 365,
+          "avg_hr": 133,
+          "max_hr": 142,
+          "avg_cadence": 86.89041,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 356,
+          "avg_hr": 131,
+          "max_hr": 139,
+          "avg_cadence": 86.66573,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 356,
+          "avg_hr": 131,
+          "max_hr": 139,
+          "avg_cadence": 86.365166,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 355,
+          "avg_hr": 133,
+          "max_hr": 144,
+          "avg_cadence": 86.06197,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "359s@132bpm87rpm",
+          "duration_secs": 360,
+          "avg_hr": 138,
+          "max_hr": 150,
+          "avg_cadence": 86.08056,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "180s@136bpm87rpm",
+          "duration_secs": 180,
+          "avg_hr": 136,
+          "max_hr": 140,
+          "avg_cadence": 86.603355,
           "zone": 1
         }
       ]
