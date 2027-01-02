@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:24:28.181481",
+  "generated_at": "2027-01-02T16:28:08.995619",
   "version": "3.106",
   "script_hash": "f323f1d6d720",
   "scan_hours": 72,
@@ -638,6 +638,79 @@
           "avg_hr": 145,
           "max_hr": 145,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i231374874",
+      "date": "2027-01-02",
+      "type": "Run",
+      "name": "Night \u30e9\u30f3",
+      "interval_summary": [
+        "5x 5m57s 147bpm",
+        "1x 71s 150bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "357s@147bpm87rpm",
+          "duration_secs": 374,
+          "avg_hr": 142,
+          "max_hr": 149,
+          "avg_cadence": 86.75339,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "357s@147bpm87rpm",
+          "duration_secs": 363,
+          "avg_hr": 146,
+          "max_hr": 153,
+          "avg_cadence": 86.02755,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "357s@147bpm87rpm",
+          "duration_secs": 355,
+          "avg_hr": 145,
+          "max_hr": 151,
+          "avg_cadence": 86.55775,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "357s@147bpm87rpm",
+          "duration_secs": 352,
+          "avg_hr": 148,
+          "max_hr": 157,
+          "avg_cadence": 86.96875,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "357s@147bpm87rpm",
+          "duration_secs": 342,
+          "avg_hr": 153,
+          "max_hr": 160,
+          "avg_cadence": 87.190056,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "71s@150bpm88rpm",
+          "duration_secs": 71,
+          "avg_hr": 150,
+          "max_hr": 154,
+          "avg_cadence": 87.73239,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 154,
+          "max_hr": 154,
+          "zone": 3
         }
       ]
     }
